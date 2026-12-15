@@ -1,7 +1,11 @@
 @import "tailwindcss";
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-white m-4 text-2xl;
+    @apply bg-slate-50 text-slate-800 antialiased;
   }
 }
